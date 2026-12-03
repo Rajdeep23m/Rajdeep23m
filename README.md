@@ -1,12 +1,14 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="Rajdeep Mondal: Software Engineer. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “What if i had made a Movie ??”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
+  <img alt="Rajdeep Mondal: Software Engineer. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “What if...? I made a Marvel Movie ??”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
 </picture>
 </p>
 
 <p align="center"><b>Rajdeep Mondal</b> · Software Engineer</p>
-<p align="center"><a href="mailto:rajdeep23082003@gmail.com"><img src="./assets/links/email.svg" alt="rajdeep23082003@gmail.com" height="28"></a> <a href="https://www.instagram.com/its_rajdeep_m"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a> <a href="https://www.linkedin.com/in/rajdeep-mondal-22b54a28a/details/skills/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://www.artstation.com/phntmon"><img src="./assets/links/artstation.svg" alt="ArtStation" height="28"></a></p>
+<p align="center"><a href="mailto:rajdeep23082003@gmail.com"><img src="./assets/links/email.svg" alt="rajdeep23082003@gmail.com" height="28"></a> <a href="https://www.instagram.com/its_rajdeep_m"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a> <a href="https://www.artstation.com/phntm"><img src="./assets/links/artstation.svg" alt="ArtStation" height="28"></a> <a href="https://www.youtube.com/@phntmonmusic"><img src="./assets/links/youtube.svg" alt="YouTube" height="28"></a></p>
+
+**In focus.** A computer science graduate with so many hobbies and curiosity
 
 **Currently hyperfocused on:** Myself
 
@@ -15,15 +17,15 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 1 contributions on 1 active days. Longest streak 1 days, 0 stars, 0 followers, 3 years on GitHub. Languages: Shell 41%, Roff 30%, Batchfile 29%, Python 1%." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 1,260 contributions on 339 active days, biggest hyperfocus episode 8 days and 48 contributions. Longest streak 46 days, 0 stars, 0 followers, 3 years on GitHub. Languages: Shell 41%, Roff 30%, Batchfile 29%, Python 1%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
 <details>
 <summary><sub>Reading the signal</sub></summary>
 
-- **Seismograph:** one swing of the pen per day of the last 365. The bigger the swing, the busier the day.
-- **Time, as experienced:** there are two times, now and not now. The bars under the clock are contributions by weekday (busiest: Tue).
+- **Seismograph:** one swing of the pen per day of the last 365. The bigger the swing, the busier the day. Orange bands mark hyperfocus episodes, the most intense runs of back-to-back busy days. The biggest, HF-1, ran 8 days and logged 48 contributions.
+- **Time, as experienced:** there are two times, now and not now. The bars under the clock are contributions by weekday (busiest: Thu).
 - **Counters:** longest streak, contributions in the last 12 months, active days, stars, followers and years on GitHub.
 - **Dopamine by source:** language share by bytes across public repositories.
 - **The opening shot:** autofocus hunts through the noise, then locks on. The out-of-focus lights behind it are the last 12 months, one per month; bigger and brighter means busier.
