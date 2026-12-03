@@ -1,12 +1,14 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="Rajdeep Mondal: GitHub profile. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “what if I rewrote it in Rust?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
+  <img alt="Rajdeep Mondal: Software Engineer. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “What if i had made a Movie ??”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
 </picture>
 </p>
 
-<p align="center"><b>Rajdeep Mondal</b></p>
+<p align="center"><b>Rajdeep Mondal</b> · Software Engineer</p>
+<p align="center"><a href="mailto:rajdeep23082003@gmail.com"><img src="./assets/links/email.svg" alt="rajdeep23082003@gmail.com" height="28"></a> <a href="https://www.instagram.com/its_rajdeep_m"><img src="./assets/links/instagram.svg" alt="Instagram" height="28"></a> <a href="https://www.linkedin.com/in/rajdeep-mondal-22b54a28a/details/skills/"><img src="./assets/links/linkedin.svg" alt="LinkedIn" height="28"></a> <a href="https://www.artstation.com/phntmon"><img src="./assets/links/artstation.svg" alt="ArtStation" height="28"></a></p>
 
+**Currently hyperfocused on:** Myself
 
 #### Signal
 
@@ -40,6 +42,6 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-end-dark.svg">
-  <img alt="A film slate snaps shut: that's a wrap. Thanks for your attention. I know it’s a limited resource." src="./assets/adhd-end-light.svg" width="100%">
+  <img alt="A film slate snaps shut: that's a wrap. Thanks for your visit Try Relaxing for now" src="./assets/adhd-end-light.svg" width="100%">
 </picture>
 </p>
